@@ -4,7 +4,10 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     static void main() {
-     Student student = new Student("Али " ,18, "ОшМУ");
-     student.printInfo();
+     Dog dog = new Dog("Bobik");
+
+     dog.makeSound();
+
+
     }
 }
