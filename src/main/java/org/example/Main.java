@@ -4,10 +4,7 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     static void main() {
-     Dog dog = new Dog("Bobik");
-
-     dog.makeSound();
-
-
+     Manager manager =new Manager("Куба", 30000, 5000);
+     manager.getTotalSalary();
     }
 }
